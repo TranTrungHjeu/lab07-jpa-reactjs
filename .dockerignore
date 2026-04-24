@@ -1,0 +1,13 @@
+target
+node_modules
+.git
+.github
+.gitignore
+README.md
+HELP.md
+*.md
+Dockerfile*
+docker-compose.yml
+**/.env
+frontend/node_modules
+frontend/dist
